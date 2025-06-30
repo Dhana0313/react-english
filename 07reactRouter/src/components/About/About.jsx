@@ -8,7 +8,7 @@ export default function About() {
                 <div className="space-y-6 md:space-y-0 md:flex md:gap-6 lg:items-center lg:gap-12">
                     <div className="md:5/12 lg:w-5/12">
                         <img
-                            src="https://tailus.io/sources/blocks/left-image/preview/images/startup.png"
+                            src="https://media.istockphoto.com/id/2115169729/photo/terrace.jpg?s=2048x2048&w=is&k=20&c=xTVNvnU7k7kxM3QKhFAbdZaQ1VzrRZDn1GXm07EqtbM="
                             alt="image"
                         />
                     </div>
