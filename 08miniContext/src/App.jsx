@@ -4,16 +4,17 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import Login from './components/Login'
 import Profile from './components/Profile'
+import UserContextProvider from './components/context/UserContextProvider'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <>
-      <h1>React videos for</h1>
+    <UserContextProvider>
+      <h1>React videos for context API</h1>
       <Login />
       <Profile />
-    </>
+    </UserContextProvider>
   )
 }
 
